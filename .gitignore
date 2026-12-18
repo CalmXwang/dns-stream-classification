@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+*.asv
+/results/
+/logs/
+/checkpoints/
+/data/
+.env
+*.pkl
+*.dat
+*.mat
+octave-workspace
